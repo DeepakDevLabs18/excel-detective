@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Excel Detective · Reverse Engineering Toolkit</title>
+<link rel="stylesheet" href="style.css"></head>
+<body data-tool="excel-detective"><header><a href="https://deepakdevlabs18.github.io/reverse-engineering-toolkit/">Reverse Engineering Toolkit</a><a href="https://github.com/DeepakDevLabs18/excel-detective">GitHub ↗</a></header>
+<main><b>04 / Spreadsheets</b><h1>Excel Detective</h1><p>Trace formulas and spot hidden sheets or error values.</p><small>Choose a standard .xlsx workbook or paste one formula per line like C2 = A2*B2. References are approximate. Ranges show endpoints. No formula execution. 12 MB of worksheet XML maximum.</small>
+<div class="work"><section>
+<label for="files">Choose local input</label><input type="file" id="files" >
+<input id="other" type="file" hidden>
+<textarea id="input" rows="10" aria-label="Text input" placeholder="Paste text or try a sample…" spellcheck="false" ></textarea>
+<nav><button id="run">Inspect</button><button id="sample">Try a sample</button><button id="clear">Clear</button></nav>
+</section><section><h2 id="summary" role="status">Ready to inspect</h2>
+<div id="chips"></div><pre id="out"></pre><button hidden id="save">Save JSON report</button></section></div>
+<small>Runs locally · 32 MiB per file · Text input up to 1 MB. Reports may contain personal information. Review before sharing.</small>
+</main><script src="tool.js"></script><script src="app.js"></script></body></html>

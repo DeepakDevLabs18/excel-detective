@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1120px,91%);font:16px/1.55 system-ui,sans-serif;color:#162635;background:#f6f7f4}
+header,nav,#chips{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{justify-content:space-between;padding:22px 0;border-bottom:1px solid #cbd4d2}
+header a{color:#163146;text-decoration:none;font-weight:750}
+header a:first-child:before{content:'◩';padding:4px 8px;background:#203637;color:#d9fc79;margin-right:10px;border-radius:7px}
+main{padding:36px 0}
+h1,h2,p{margin:0 0 12px}
+h1{font-size:clamp(38px,6vw,72px);letter-spacing:-.065em;line-height:1.08;margin:14px 0}
+h2{font-size:21px;letter-spacing:-.04em}
+p,small{color:#485965}
+small{display:block;line-height:1.6}
+b,label{font:700 12px/1.5 monospace;text-transform:uppercase;color:#145f58;letter-spacing:.1em}
+.grid,.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px;margin:30px 0}
+.grid a,section{background:white;padding:22px;border:1px solid #d6dedd;border-radius:16px;color:inherit;text-decoration:none;min-width:0}
+.grid a:hover,.grid a:focus-visible{border-color:#155e53;background:#edf8df}
+.grid a:first-child{background:#203637;color:white}
+.grid a:first-child p,.grid a:first-child b{color:#d8f9a6}
+.grid h2{margin:16px 0 6px}
+.grid a:before{content:'↗';float:right;font-size:22px}
+textarea,pre{font:14px/1.6 ui-monospace,monospace;width:100%;max-height:540px;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto}
+textarea{border:1px solid #ccd7d4;border-radius:9px;padding:14px;resize:vertical}
+input{width:100%;margin:10px 0 18px}
+button,input::file-selector-button{font:600 14px system-ui;padding:11px 14px;border:0;border-radius:9px;background:#e8efea;color:#203637;cursor:pointer}
+button:hover{outline:2px solid #64ad97}
+#run{background:#173e37;color:white}
+nav{margin-top:14px}
+section:last-child{background:#172f34;color:#f3f8ed}
+#summary{color:#ceff85;overflow-wrap:anywhere}
+#chips span{background:white;color:#142d33;border-radius:5px;padding:6px;font:13px monospace;overflow-wrap:anywhere}
+footer{padding-bottom:28px}
